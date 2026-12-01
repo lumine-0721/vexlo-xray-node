@@ -1,0 +1,1 @@
+{"inbounds":[{"listen":"0.0.0.0","port":3000,"protocol":"vless","settings":{"clients":[{"id":"bedef848-c9f6-4cc2-8138-4bac19599146"}],"decryption":"none"},"streamSettings":{"network":"ws","security":"none","wsSettings":{"path":"/lumine-ws"}}}],"log":{"loglevel":"warning"},"outbounds":[{"protocol":"freedom","tag":"direct"}]}
